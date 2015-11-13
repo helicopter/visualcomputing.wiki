@@ -1,0 +1,1 @@
+### Occlusion - The ability to hide an object behind other objects. I.e. if a virtual object is under a table, then the table legs should block the image of the object. 
