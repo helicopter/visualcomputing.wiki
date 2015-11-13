@@ -6,3 +6,6 @@ The 3d region in which the eye can be placed and still see the entire display in
 
 ### Stereopsis
 The lateral disparity between left and right images. The most powerful depth cue for distance up to 6-9 m. But can be effective up to a few hundreds of meters. 
+
+### Image registration
+The process of converting different datasets into one coordinate system
