@@ -12,3 +12,7 @@ The process of converting different datasets into one coordinate system
 
 ### Structure from motion (SFM)
 Estimating three dimensional images from two dimensional image sequences.
+
+### Gaussian and laplacian pyramids
+Decompose an image into successively lower resolution images: http://www.cs.utah.edu/~arul/report/node12.html
+
