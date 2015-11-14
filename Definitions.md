@@ -9,3 +9,6 @@ The lateral disparity between left and right images. The most powerful depth cue
 
 ### Image registration
 The process of converting different datasets into one coordinate system
+
+### Structure from motion (SFM)
+Estimating three dimensional images from two dimensional image sequences.
